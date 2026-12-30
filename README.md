@@ -1,22 +1,4 @@
-# Project Faolan
 
-Project Faolan is a server-protocol emulator for the MMORPG _Age of Conan_, written in C# (.NET 11). It
-reimplements the game's network protocol — login, character creation, world entry, inventory, combat, chat,
-NPCs and the auction house — by mirroring real packet captures byte-for-byte, so a game client can connect
-to it and play.
-
-It is a **protocol-research and preservation project**, not a finished game server. Packet captures are the
-source of truth: where the emulator and a retail capture disagree, the emulator is wrong. Many subsystems are
-decoded and working; others are partially implemented or gated on further reverse-engineering.
-
-> **Disclaimer.** This is an independent, non-commercial research project for interoperability and game
-> preservation. _Age of Conan_ is a trademark of Funcom; this project is not affiliated with or endorsed by Funcom.
-
-## Feature status
-
-What you can actually do, by subsystem. This is a research/preservation project, so "works" means _reproduced
-byte-for-byte against a retail capture and (usually) confirmed in a real game client_ — not production-hardened.
-Open work is tracked as GitHub issues.
 
 **Legend:** ✅ working · 🟡 partial / needs work · ⬜ not started (roadmap)
 
